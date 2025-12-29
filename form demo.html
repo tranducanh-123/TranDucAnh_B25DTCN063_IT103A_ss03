@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <fieldset>
+      <figure>
+        <legend>
+          <!-- Cấu trúc của 1 form-->
+          <h3>Thêm thông tin sinh viên</h3>
+        </legend>
+      </figure>
+    </fieldset>
+    <form>
+      <!-- Thân form - Chứa các label và  input nhập xuất-->
+      <div>
+        <label for="Fullname">Họ và tên</label>
+        <input id="Fullname" type="text" placeholder="Nhâp họ và tên" />
+      </div>
+      <br />
+      <div>
+        <label for="Telephone">Số điện thoại</label>
+        <input id="Telephone" type="tel" placeholder="Số điện thoại" />
+      </div>
+      <br />
+      <div>
+        <label for="Email">Email</label>
+        <input id="Email" type="email" placeholder="Nhập email" />
+      </div>
+      <br />
+      <div>
+        <label for="Password">Mật khẩu</label>
+        <input id="Password" type="password" placeholder="Nhập mật khẩu" />
+      </div>
+      <br />
+      <div>
+        <label for="gender">Giới tính</label>
+        <input checked id="gender" type="radio" name="gender" />Nam
+        <input id="gender" type="radio" name="gender" />Nữ
+        <input id="gender" type="radio" name="gender" />Khác
+      </div>
+      <br />
+      <div>
+        <label for="hobbit">Sở thích</label>
+        <input type="checkbox" />Nhảy dây<input type="checkbox" />Bơi lội
+      </div>
+      <br />
+      <div>
+        <label for="dateofbirth">Ngày sinh</label>
+        <input type="date" id="dateofbirth" />
+      </div>
+      <br />
+      <div>
+        <label for="">Tỉnh/Thành phố</label>
+        <select name="" id="">
+          <option value="">Hà Nội</option>
+          <option value="">Phú Thọ</option>
+          <option value="">Hải Phòng</option>
+          <option value="">Nghệ An</option>
+          <option value="">Bình Dương</option>
+        </select>
+      </div>
+      <br />
+      <div>
+        <label for="">Tiến độ học tập</label>
+        <input type="range" />
+      </div>
+      <br />
+      <div>
+        <label for="">Màu sắc yêu thích</label>
+        <input type="color" />
+      </div>
+      <div>
+        <input type="button" value="Hủy" />
+        <input type="reset" value="Làm mới" />
+        <input type="submit" value="Thêm mới" />
+      </div>
+    </form>
+    <!-- Chân form - Chứa các nút hành động-->
+  </body>
+</html>
